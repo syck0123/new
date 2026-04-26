@@ -1,0 +1,18 @@
+{
+  "name": "D・C・R (DRUNK COSMIC ROULETTE)",
+  "short_name": "D・C・R",
+  "description": "スマホやPCで遊べる、ボタン1つでランダムイベントが発生する宇宙ネオン風運ゲー",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b0c10",
+  "theme_color": "#0b0c10",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
